@@ -4,3 +4,7 @@ I will report what happened then proceed to highlight areas where the management
 
 To work on the exploratory data analysis file and the cleaning file, you will require numpy and pandas [python libraries].
 When feeding data to the database (database_design.ipynb) and later the SQL analysis, you will require postgres (it can be run in a docker container), sqlalchemy, matplotlib and seaborn.
+
+Write-up: 
+Visualizations :
+Presentation : 
